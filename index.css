@@ -4,7 +4,7 @@
   --accent: #38bdf8;
   --accent-soft: rgba(56, 189, 248, 0.14);
   --text: #e2e8f0;
-  --muted: #94a3b8;
+  --muted: #94a3b8; 
 }
 
 * {
@@ -22,6 +22,7 @@ body {
   color: var(--text);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.6;
+  margin: 0;
 }
 
 img {
@@ -29,6 +30,11 @@ img {
   display: block;
 }
 
+#webpage{
+    align-items: center;
+    justify-content: center;
+    color: hsla(172, 50%, 70%, 0.897);
+}
 .header {
   padding: 2rem 1.5rem;
   max-width: 1100px;
@@ -49,12 +55,15 @@ img {
 }
 
 .nav-list {
-  display: flex;
+  display: grid;
   flex-wrap: wrap;
   gap: 1rem;
   list-style: none;
   padding: 0;
   margin: 0;
+}
+.nav-list a:hover{
+    color: green;
 }
 
 .nav-list a {
@@ -67,7 +76,7 @@ img {
 
 .nav-list a:hover,
 .nav-list a:focus-visible {
-  background: rgba(56, 189, 248, 0.18);
+  background: rgba(0, 198, 8, 0.18);
 }
 
 main {
@@ -232,5 +241,53 @@ section:nth-of-type(3) p {
 
   .tech-list {
     grid-template-columns: 1fr;
+  }
+}
+
+.footer {
+  padding: 2rem 1.5rem;
+  background: rgba(15, 23, 42, 0.85);
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--muted);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--accent);
+}
+
+@media (max-width: 520px) {
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
